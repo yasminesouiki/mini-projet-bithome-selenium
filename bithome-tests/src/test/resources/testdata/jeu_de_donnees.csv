@@ -1,0 +1,15 @@
+cle;valeur;utilise_par;description
+base.url;https://bithome.tn/;TC01;Adresse du site teste
+home.title.keyword;Bit Home;TC01;Texte attendu dans le titre de la page d'accueil
+search.existing;Razer;TC03,TC08;Marque presente dans le catalogue
+search.unknown;PRODUIT_INEXISTANT_TEST_987654;TC04;Mot-cle sans aucun resultat
+category.path;product-category/gaming-accessories/mouse/;TC05,TC06,TC07;Categorie Gaming accessories > Mouse
+category.title;MOUSE;TC05;Titre attendu de la categorie
+sort.orderby;price;TC06;Tri par prix croissant
+product.path;shop/razer-atlas-pro/;TC09,TC10,TC11;Fiche d'un produit en stock
+product.name;Razer Atlas Pro;TC09,TC11,TC12;Nom attendu du produit
+login.invalid.username;utilisateur.inexistant.test@example.com;TC15;Identifiant fictif (jamais un vrai compte)
+login.invalid.password;MotDePasseIncorrect123!;TC15;Mot de passe fictif
+register.invalid.email;adresse-email-invalide;TC17;E-mail sans @ refuse par le formulaire
+contact.path;contact/;TC18,TC19;Page contact
+notfound.path;page-inexistante-test-404/;TC20;Adresse qui n'existe pas

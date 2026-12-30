@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite Bithome" verbose="1">
+  <listeners>
+    <listener class-name="com.bithome.test.TestListener"/>
+  </listeners>
+  <test name="Tests fonctionnels Bithome (20 cas)">
+    <classes>
+      <class name="com.bithome.test.BithomeTest"/>
+    </classes>
+  </test>
+</suite>

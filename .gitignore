@@ -1,0 +1,7 @@
+target/
+erreurs/
+*.zip
+__pycache__/
+.vscode/
+.idea/
+livrables/04-05-06_Projet_Selenium_Maven/

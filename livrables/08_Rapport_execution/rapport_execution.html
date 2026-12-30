@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Rapport d'exécution – Tests Bithome</title>
+<style>
+ body{font-family:Segoe UI,Arial,sans-serif;margin:32px;color:#1d1d1f;background:#fafafa}
+ h1{color:#1F4E79;margin-bottom:4px} .sub{color:#555;margin-top:0}
+ .cards{display:flex;gap:16px;margin:24px 0}
+ .card{flex:1;background:#fff;border-radius:10px;padding:16px 20px;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+ .card b{display:block;font-size:32px} .card span{color:#666}
+ .ok b{color:#1e7e34} .ko b{color:#c62828} .sk b{color:#b26a00}
+ .bar{height:14px;border-radius:7px;background:#ffcdd2;overflow:hidden;margin-bottom:24px}
+ .bar div{height:100%;background:#43a047;width:100%}
+ table{border-collapse:collapse;width:100%;background:#fff;font-size:14px}
+ th{background:#1F4E79;color:#fff;text-align:left;padding:8px}
+ td{border-bottom:1px solid #e0e0e0;padding:7px 8px;vertical-align:top}
+ .st{font-weight:600;text-align:center} .passed{color:#1e7e34;background:#e8f5e9}
+ .failed{color:#c62828;background:#ffebee} .skipped{color:#b26a00;background:#fff8e1}
+ .num{text-align:right} code{font-size:12px}
+ footer{margin-top:24px;color:#777;font-size:13px}
+</style></head><body>
+<h1>Rapport d'exécution des tests automatisés</h1>
+<p class="sub">Site testé : <a href="https://bithome.tn/">https://bithome.tn/</a> · Selenium 4.27 + TestNG 7.10 · Microsoft Edge 159 ·
+Exécution du 2026-12-30T11:04:00 GMT+01:00 · Durée totale 177 s<br>
+Yasmine SOUIKI – Test et Validation – 2026-2027</p>
+<div class="cards">
+ <div class="card"><b>20</b><span>Tests exécutés</span></div>
+ <div class="card ok"><b>20</b><span>Passed</span></div>
+ <div class="card ko"><b>0</b><span>Failed</span></div>
+ <div class="card sk"><b>0</b><span>Skipped</span></div>
+ <div class="card ok"><b>100 %</b><span>Taux de réussite</span></div>
+</div>
+<div class="bar"><div></div></div>
+<table><thead><tr><th>ID</th><th>Module</th><th>Cas de test</th><th>Méthode</th><th>Résultat attendu</th>
+<th>Statut</th><th>Durée (s)</th><th>Message</th></tr></thead><tbody>
+<tr><td>TC01</td><td>Accueil</td><td>Ouvrir la page d&#x27;accueil</td><td><code>tc01_openHomepage</code></td><td>L&#x27;URL commence par https://bithome.tn/ et le titre contient « Bit Home »</td><td class='st passed'>Passed</td><td class='num'>10.5</td><td></td></tr><tr><td>TC02</td><td>Accueil</td><td>Éléments de l&#x27;en-tête visibles</td><td><code>tc02_headerElements</code></td><td>Barre de recherche visible, liens /cart/ et /my-account/ présents</td><td class='st passed'>Passed</td><td class='num'>10.6</td><td></td></tr><tr><td>TC03</td><td>Recherche</td><td>Rechercher un produit existant</td><td><code>tc03_searchExistingProduct</code></td><td>Au moins un produit affiché dont le titre contient « Razer »</td><td class='st passed'>Passed</td><td class='num'>14.4</td><td></td></tr><tr><td>TC04</td><td>Recherche</td><td>Rechercher un produit inexistant</td><td><code>tc04_searchUnknownProduct</code></td><td>0 produit affiché et message « No products were found matching your selection. »</td><td class='st passed'>Passed</td><td class='num'>20.7</td><td></td></tr><tr><td>TC05</td><td>Catalogue</td><td>Ouvrir la catégorie Mouse</td><td><code>tc05_openCategory</code></td><td>Le titre est « MOUSE » et la liste contient au moins 1 produit</td><td class='st passed'>Passed</td><td class='num'>3.9</td><td></td></tr><tr><td>TC06</td><td>Catalogue</td><td>Trier les produits par prix croissant</td><td><code>tc06_sortByPriceAscending</code></td><td>Les prix affichés sont dans l&#x27;ordre croissant</td><td class='st passed'>Passed</td><td class='num'>3.9</td><td></td></tr><tr><td>TC07</td><td>Catalogue</td><td>Pagination : aller à la page 2</td><td><code>tc07_paginationNextPage</code></td><td>L&#x27;URL contient /page/2 et la page contient des produits</td><td class='st passed'>Passed</td><td class='num'>8.6</td><td></td></tr><tr><td>TC08</td><td>Fiche produit</td><td>Sélectionner un produit depuis la recherche</td><td><code>tc08_selectProduct</code></td><td>La fiche produit s&#x27;ouvre (/shop/...) et le titre h1 est visible</td><td class='st passed'>Passed</td><td class='num'>22.9</td><td></td></tr><tr><td>TC09</td><td>Fiche produit</td><td>Fiche produit : nom, prix et bouton d&#x27;achat</td><td><code>tc09_productDetails</code></td><td>Nom = « Razer Atlas Pro », prix non vide, bouton d&#x27;ajout visible</td><td class='st passed'>Passed</td><td class='num'>3.8</td><td></td></tr><tr><td>TC10</td><td>Fiche produit</td><td>Fiche produit : onglet Avis (Reviews)</td><td><code>tc10_productReviewsTab</code></td><td>Le panneau #tab-reviews s&#x27;affiche</td><td class='st passed'>Passed</td><td class='num'>4.7</td><td></td></tr><tr><td>TC11</td><td>Panier</td><td>Ajouter un produit au panier</td><td><code>tc11_addProductToCart</code></td><td>Le produit « Razer Atlas Pro » apparaît dans le panier</td><td class='st passed'>Passed</td><td class='num'>9.9</td><td></td></tr><tr><td>TC12</td><td>Panier</td><td>Vérifier le contenu du panier</td><td><code>tc12_verifyCart</code></td><td>Le panier n&#x27;est pas vide, 1 ligne, produit attendu présent</td><td class='st passed'>Passed</td><td class='num'>4.5</td><td></td></tr><tr><td>TC13</td><td>Panier</td><td>Supprimer le produit du panier</td><td><code>tc13_removeProductFromCart</code></td><td>Le panier est vide (« Your cart is currently empty »)</td><td class='st passed'>Passed</td><td class='num'>6.2</td><td></td></tr><tr><td>TC14</td><td>Compte</td><td>Ouvrir la page My account</td><td><code>tc14_openAccountPage</code></td><td>Formulaires Login (identifiant + mot de passe) et Register (e-mail) visibles</td><td class='st passed'>Passed</td><td class='num'>4.2</td><td></td></tr><tr><td>TC15</td><td>Compte</td><td>Connexion avec identifiants invalides</td><td><code>tc15_invalidLogin</code></td><td>Un message d&#x27;erreur s&#x27;affiche et l&#x27;utilisateur reste déconnecté</td><td class='st passed'>Passed</td><td class='num'>7.0</td><td></td></tr><tr><td>TC16</td><td>Compte</td><td>Connexion avec champs vides</td><td><code>tc16_emptyLogin</code></td><td>Message d&#x27;erreur indiquant que le nom d&#x27;utilisateur est obligatoire</td><td class='st passed'>Passed</td><td class='num'>6.3</td><td></td></tr><tr><td>TC17</td><td>Compte</td><td>Inscription avec e-mail invalide</td><td><code>tc17_invalidRegisterEmail</code></td><td>Le champ est refusé (validation HTML5), aucun compte créé, on reste sur /my-account/</td><td class='st passed'>Passed</td><td class='num'>3.7</td><td></td></tr><tr><td>TC18</td><td>Contact</td><td>Afficher le formulaire de contact</td><td><code>tc18_contactFormDisplayed</code></td><td>Champs Nom, E-mail, Téléphone, Message et bouton d&#x27;envoi visibles</td><td class='st passed'>Passed</td><td class='num'>3.9</td><td></td></tr><tr><td>TC19</td><td>Contact</td><td>Envoyer le formulaire de contact vide</td><td><code>tc19_contactFormEmptySubmit</code></td><td>Les champs obligatoires sont signalés et un message global d&#x27;erreur s&#x27;affiche ; rien n&#x27;est envoyé</td><td class='st passed'>Passed</td><td class='num'>4.2</td><td></td></tr><tr><td>TC20</td><td>Navigation</td><td>Page inexistante (erreur 404)</td><td><code>tc20_pageNotFound</code></td><td>Titre « Page Not Found » et en-tête du site (recherche) toujours disponible</td><td class='st passed'>Passed</td><td class='num'>4.3</td><td></td></tr>
+</tbody></table>
+<footer>Rapport généré à partir de target/surefire-reports/testng-results.xml.
+Le rapport natif TestNG est fourni dans testng_emailable-report.html.
+Les captures et traces des échecs se trouvent dans le dossier 09_Gestion_erreurs.</footer>
+</body></html>

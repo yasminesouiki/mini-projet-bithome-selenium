@@ -1,0 +1,73 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">Suite Bithome</th></tr>
+<tr><td><a href="#t0">Tests fonctionnels Bithome (20 cas)</a></td><td class="num">17</td><td class="num">0</td><td class="num">0</td><td class="num attn">3</td><td class="num">234 351</td><td></td><td></td></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite Bithome</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Tests fonctionnels Bithome (20 cas) &#8212; failed</th></tr><tr class="failedeven"><td rowspan="3">com.bithome.test.BithomeTest</td><td><a href="#m0">tc05_openCategory</a></td><td rowspan="1">1798624432360</td><td rowspan="1">18885</td></tr><tr class="failedeven"><td><a href="#m1">tc18_contactFormDisplayed</a></td><td rowspan="1">1798624546952</td><td rowspan="1">19688</td></tr><tr class="failedeven"><td><a href="#m2">tc19_contactFormEmptySubmit</a></td><td rowspan="1">1798624566840</td><td rowspan="1">17334</td></tr><tr><th colspan="4">Tests fonctionnels Bithome (20 cas) &#8212; passed</th></tr><tr class="passedeven"><td rowspan="17">com.bithome.test.BithomeTest</td><td><a href="#m3">tc01_openHomepage</a></td><td rowspan="1">1798624370206</td><td rowspan="1">13728</td></tr><tr class="passedeven"><td><a href="#m4">tc02_headerElements</a></td><td rowspan="1">1798624383945</td><td rowspan="1">9806</td></tr><tr class="passedeven"><td><a href="#m5">tc03_searchExistingProduct</a></td><td rowspan="1">1798624393755</td><td rowspan="1">16643</td></tr><tr class="passedeven"><td><a href="#m6">tc04_searchUnknownProduct</a></td><td rowspan="1">1798624410398</td><td rowspan="1">21959</td></tr><tr class="passedeven"><td><a href="#m7">tc06_sortByPriceAscending</a></td><td rowspan="1">1798624451731</td><td rowspan="1">6250</td></tr><tr class="passedeven"><td><a href="#m8">tc07_paginationNextPage</a></td><td rowspan="1">1798624457982</td><td rowspan="1">12063</td></tr><tr class="passedeven"><td><a href="#m9">tc08_selectProduct</a></td><td rowspan="1">1798624470047</td><td rowspan="1">25094</td></tr><tr class="passedeven"><td><a href="#m10">tc09_productDetails</a></td><td rowspan="1">1798624495152</td><td rowspan="1">5929</td></tr><tr class="passedeven"><td><a href="#m11">tc10_productReviewsTab</a></td><td rowspan="1">1798624501083</td><td rowspan="1">4734</td></tr><tr class="passedeven"><td><a href="#m12">tc11_addProductToCart</a></td><td rowspan="1">1798624505819</td><td rowspan="1">10733</td></tr><tr class="passedeven"><td><a href="#m13">tc12_verifyCart</a></td><td rowspan="1">1798624516561</td><td rowspan="1">4957</td></tr><tr class="passedeven"><td><a href="#m14">tc13_removeProductFromCart</a></td><td rowspan="1">1798624521520</td><td rowspan="1">6396</td></tr><tr class="passedeven"><td><a href="#m15">tc14_openAccountPage</a></td><td rowspan="1">1798624527918</td><td rowspan="1">4151</td></tr><tr class="passedeven"><td><a href="#m16">tc15_invalidLogin</a></td><td rowspan="1">1798624532069</td><td rowspan="1">5938</td></tr><tr class="passedeven"><td><a href="#m17">tc16_emptyLogin</a></td><td rowspan="1">1798624538009</td><td rowspan="1">5627</td></tr><tr class="passedeven"><td><a href="#m18">tc17_invalidRegisterEmail</a></td><td rowspan="1">1798624543645</td><td rowspan="1">3307</td></tr><tr class="passedeven"><td><a href="#m19">tc20_pageNotFound</a></td><td rowspan="1">1798624584373</td><td rowspan="1">4145</td></tr></tbody>
+</table>
+<h2>Tests fonctionnels Bithome (20 cas)</h2><h3 id="m0">com.bithome.test.BithomeTest#tc05_openCategory</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: h1 (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.78, fedcm:accounts: true, goog:processID: 7720, ms:edgeOptions: {debuggerAddress: localhost:65428}, msedge: {msedgedriverVersion: 159.0.4402.78 (61046c966d52..., userDataDir: C:\Users\Asus\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65428/devtoo..., se:cdpVersion: 159.0.4402.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5c3454c56e847ddeb8d9c19dff8f6155
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.bithome.pages.BasePage.visible(BasePage.java:32)
+	at com.bithome.pages.CategoryPage.getCategoryTitle(CategoryPage.java:31)
+	at com.bithome.test.BithomeTest.tc05_openCategory(BithomeTest.java:102)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.bithome.test.BithomeTest#tc18_contactFormDisplayed</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: form.wpcf7-form (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.78, fedcm:accounts: true, goog:processID: 7720, ms:edgeOptions: {debuggerAddress: localhost:65428}, msedge: {msedgedriverVersion: 159.0.4402.78 (61046c966d52..., userDataDir: C:\Users\Asus\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65428/devtoo..., se:cdpVersion: 159.0.4402.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5c3454c56e847ddeb8d9c19dff8f6155
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.bithome.pages.BasePage.visible(BasePage.java:32)
+	at com.bithome.pages.ContactPage.openContactPage(ContactPage.java:24)
+	at com.bithome.test.BithomeTest.tc18_contactFormDisplayed(BithomeTest.java:230)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.bithome.test.BithomeTest#tc19_contactFormEmptySubmit</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: form.wpcf7-form (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.78, fedcm:accounts: true, goog:processID: 7720, ms:edgeOptions: {debuggerAddress: localhost:65428}, msedge: {msedgedriverVersion: 159.0.4402.78 (61046c966d52..., userDataDir: C:\Users\Asus\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65428/devtoo..., se:cdpVersion: 159.0.4402.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5c3454c56e847ddeb8d9c19dff8f6155
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.bithome.pages.BasePage.visible(BasePage.java:32)
+	at com.bithome.pages.ContactPage.openContactPage(ContactPage.java:24)
+	at com.bithome.test.BithomeTest.tc19_contactFormEmptySubmit(BithomeTest.java:237)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.bithome.test.BithomeTest#tc01_openHomepage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.bithome.test.BithomeTest#tc02_headerElements</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.bithome.test.BithomeTest#tc03_searchExistingProduct</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.bithome.test.BithomeTest#tc04_searchUnknownProduct</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.bithome.test.BithomeTest#tc06_sortByPriceAscending</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.bithome.test.BithomeTest#tc07_paginationNextPage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.bithome.test.BithomeTest#tc08_selectProduct</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.bithome.test.BithomeTest#tc09_productDetails</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">com.bithome.test.BithomeTest#tc10_productReviewsTab</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">com.bithome.test.BithomeTest#tc11_addProductToCart</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m13">com.bithome.test.BithomeTest#tc12_verifyCart</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m14">com.bithome.test.BithomeTest#tc13_removeProductFromCart</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m15">com.bithome.test.BithomeTest#tc14_openAccountPage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m16">com.bithome.test.BithomeTest#tc15_invalidLogin</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m17">com.bithome.test.BithomeTest#tc16_emptyLogin</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m18">com.bithome.test.BithomeTest#tc17_invalidRegisterEmail</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m19">com.bithome.test.BithomeTest#tc20_pageNotFound</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>
